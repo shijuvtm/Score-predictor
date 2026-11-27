@@ -2,6 +2,7 @@ import { Suspense, lazy, useEffect, useState } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
+import Local from "./components/Local.jsx";
 import LoadingSpinner from "./components/LoadingSpinner.jsx";
 import { AuthProvider, useAuth } from "./auth/AuthContext.jsx";
 import {
@@ -60,6 +61,7 @@ export default function App() {
             <Route path="/profile" element={<ProfilePage />} />
             <Route path="/about" element={<About />} />
             <Route path="*" element={<NotFound />} />
+            <Route path="/local" element={<Local />} />
             </Routes>
           </Suspense>
         </div>

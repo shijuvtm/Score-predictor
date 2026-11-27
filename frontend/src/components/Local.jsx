@@ -1,6 +1,6 @@
 
 import React, { useEffect, useState } from "react";
-import "./App.css";
+import "./local.css";
 
 const STORAGE_KEY = "local-cricket-match-v2";
 
@@ -47,7 +47,7 @@ const emptyBowler = () => ({
 
 const clone = (value) => JSON.parse(JSON.stringify(value));
 
-export default function App() {
+export default function Local() {
   const [match, setMatch] = useState(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);

@@ -5,6 +5,7 @@ import PredictionForm from "../components/PredictionForm.jsx";
 import ResultCard from "../components/ResultCard.jsx";
 import PredictionHistory from "../components/PredictionHistory.jsx";
 import WeatherCard from "../components/WeatherCard.jsx";
+import Local from "../components/Local.jsx";
 import { fetchTeams, fetchPrediction, fetchWeather, getErrorMessage } from "../services/api.js";
 import { FALLBACK_TEAMS } from "../constants/teams.js";
 

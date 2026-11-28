@@ -61,7 +61,7 @@ export default function App() {
             <Route path="/profile" element={<ProfilePage />} />
             <Route path="/about" element={<About />} />
             <Route path="*" element={<NotFound />} />
-            <Route path="/local" element={<Local />} />
+            <Route path="/local" element={<RequireAuth><Local /> </RequireAuth> } />
             </Routes>
           </Suspense>
         </div>

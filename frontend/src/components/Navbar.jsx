@@ -40,6 +40,7 @@ export default function Navbar({ theme, onToggleTheme }) {
         <div className="hidden items-center gap-0.5 xl:flex">
           {links.map(([to, label, end]) => <NavLink key={to} to={to} end={end} className={linkClass}>{label}</NavLink>)}
           <NavLink to="/predictor" className="ml-1 rounded-full bg-ball px-4 py-2 text-sm font-bold text-white transition hover:bg-ball-dark">Score Predictor</NavLink>
+          <NavLink to="/local" className="ml-1 rounded-full bg-ball px-4 py-2 text-sm font-bold text-white transition hover:bg-ball-dark">Local Match Creator</NavLink>
           {user ? <>
             <NavLink to="/profile" className={linkClass}>{user.name}</NavLink>
             <button type="button" onClick={handleLogout} className={linkClass}>Logout</button>
@@ -50,6 +51,7 @@ export default function Navbar({ theme, onToggleTheme }) {
         </div>
         <div className="flex items-center gap-2 xl:hidden">
           <NavLink to="/predictor" className="rounded-full bg-ball px-3 py-2 text-xs font-bold text-white sm:px-4 sm:text-sm">Predict</NavLink>
+          <NavLink to="/local" className="rounded-full bg-ball px-3 py-2 text-xs font-bold text-white sm:px-4 sm:text-sm">Local Match Creator</NavLink>
           <button type="button" onClick={onToggleTheme} aria-label="Toggle dark mode" className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 dark:border-white/10">{theme === "dark" ? <HiOutlineSun size={18} /> : <HiOutlineMoon size={18} />}</button>
           <button type="button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="mobile-navigation" aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"} className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 dark:border-white/10">{menuOpen ? <HiOutlineXMark size={20} /> : <HiOutlineBars3 size={20} />}</button>
         </div>
